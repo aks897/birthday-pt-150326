@@ -1,0 +1,7 @@
+{
+  "name": "Max Data Entry Services",
+  "productName": "Max Data Entry Services",
+  "version": "1.0.0",
+  "main": "default_app.js",
+  "license": "MIT"
+}
